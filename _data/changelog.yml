@@ -5,9 +5,15 @@
 # version: pubspec.yaml の build-name（1.1.0 など）
 # date:    ストアでの公開日（YYYY-MM-DD）
 # notes:   ja・en の箇条書き。ストアのリリースノートと同じ内容にする
+# platforms: 配信した OS（windows / macos / ios / android）。省略するとすべての OS。
+#            一部の OS だけに出したバージョンは必ず書く。アプリの設定画面の「最新バージョン」は、
+#            その端末の OS に配信したバージョンだけで比べる（1.2.0 から）。古いアプリはこの項目を読まないので、
+#            feed.json では全 OS 向けのバージョンを先に並べ、古いアプリにはそれを最新として見せる。
+#            あとから同じ版を別の OS にも出したら、その OS を足す（すべてになったら項目ごと消す）。
 
 - version: 1.1.1
   date: 2026-11-23
+  platforms: [ios]
   notes:
     ja:
       - iOS で Dropbox との同期を使えるようにしました

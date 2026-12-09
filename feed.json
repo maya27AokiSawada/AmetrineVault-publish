@@ -24,10 +24,19 @@ permalink: /feed.json
     {%- endfor %}
   ],
   "releases": [
-    {%- for release in site.data.changelog %}
+    {%- comment -%}
+      全 OS 向け（platforms なし）を先に、一部の OS だけのものを後に並べる。古いアプリ（1.2.0 より前）は
+      platforms を読まず先頭を最新とみなすので、ほかの OS だけに出した版を最新と見せないため。
+      新しいアプリは platforms で絞り、番号順に並べ直す。
+    {%- endcomment -%}
+    {%- assign common = site.data.changelog | where_exp: "r", "r.platforms == nil" -%}
+    {%- assign limited = site.data.changelog | where_exp: "r", "r.platforms != nil" -%}
+    {%- assign ordered = common | concat: limited -%}
+    {%- for release in ordered %}
     {
       "version": {{ release.version | jsonify }},
       "date": {{ release.date | date: '%Y-%m-%d' | jsonify }},
+      "platforms": {% if release.platforms %}{{ release.platforms | jsonify }}{% else %}[]{% endif %},
       "notes": {{ release.notes | jsonify }}
     }{% unless forloop.last %},{% endunless %}
     {%- endfor %}
