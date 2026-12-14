@@ -40,7 +40,7 @@ This End User License Agreement (the "Agreement") sets out the terms for using t
 
 1. An account with an email address and password is required to purchase and verify the License (except in the case of Section 3, paragraph 6).
 2. You are responsible for keeping your password secure.
-3. You may request deletion of your account at any time. The procedure is described in the [Privacy Policy]({{ '/en/privacy/' | relative_url }}#account-deletion). When your account is deleted, any License linked to it can no longer be used.
+3. You may request deletion of your account at any time. The procedure is described in the [Privacy Policy]({{ '/en/privacy/' | relative_url }}#account-deletion). When your account is deleted, any License linked to it can no longer be used. However, a License purchased from a Store can be used again by restoring the purchase with a new account (except for refunded purchases).
 
 ## 5. Your Data
 

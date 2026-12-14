@@ -124,16 +124,22 @@ If you live in the European Economic Area, the United Kingdom, California or ano
 
 ## 9. Account Deletion {#account-deletion}
 
-You can request deletion of your account without the App, as follows:
+### Delete in the App
+
+Sign in, open "Account and license…" from the account menu, and choose "Delete account…". Enter your password and confirm, and your account is deleted immediately. If your version does not show this item, update the App or use the email method below.
+
+### Request by email
+
+You can also request deletion without the App, as follows:
 
 1. From the email address registered to your account, send an email to <a href="mailto:{{ site.contact_email }}?subject={{ site.app_name | uri_escape }}%20account%20deletion">{{ site.contact_email }}</a> with the subject "{{ site.app_name }} account deletion".
 2. After verifying your identity, we will delete your account, as a rule within 30 days, and notify you by email when it is done.
 
 What is deleted: your email address, password, account identifier and License information.
 
-What is retained: purchase records that must be kept under tax and accounting laws (only for the legally required period). Crash reports are not linked to your account and are deleted when their retention period (up to 90 days) expires.
+What is retained: purchase records that must be kept under tax and accounting laws (only for the legally required period). The account identifier is removed from these records. They are also used to verify restored purchases, and a restored purchase is linked to your new account. Crash reports are not linked to your account and are deleted when their retention period (up to 90 days) expires.
 
-Please note: once your account is deleted, any License linked to it can no longer be used, and this cannot be undone. Refunds for Store purchases are subject to each Store's policy. Notes on your device are not deleted (notes in the folder you chose remain even if you delete the App).
+Please note: deleting your account cannot be undone, and any License linked to it stops working. If you purchased the License from a Store, you can use it again by creating a new account and restoring the purchase with the same Store account you used to buy it (except for refunded purchases). Refunds for Store purchases are subject to each Store's policy. Notes on your device are not deleted (notes in the folder you chose remain even if you delete the App).
 
 ## 10. Children
 
