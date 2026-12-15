@@ -9,7 +9,7 @@ permalink: /en/requirements/
 
 # System Requirements
 
-<p class="meta">Last updated: {{ site.effective_date_en }}</p>
+<p class="meta">Last updated: {{ site.requirements_updated_en }}</p>
 
 ## Supported Platforms
 
@@ -23,7 +23,7 @@ permalink: /en/requirements/
 
 - On iPad and Android tablets, the app is designed for **landscape** orientation. Because it shows three panes side by side (tree, editor and outline), it may not display properly on smartphone screens.
 - On Chromebook, keyboard and mouse (touchpad) are supported. A touchscreen is not required.
-- **On Android tablets and Chromebooks, notes are stored in the app's own folder.** Files in other folders on the device (such as Documents) cannot be opened. To exchange notes with your other devices, use Dropbox or SFTP sync. **Uninstalling the app also deletes the notes in the app's folder** (notes you have synced remain in Dropbox or on your server).
+- **On iPad, Android tablets and Chromebooks, notes are stored in the app's own folder.** Files in other folders on the device (such as Documents) cannot be opened (on iPad, you can put notes into the app's folder with the Files app). To exchange notes with your other devices, use Dropbox or SFTP sync. **Uninstalling the app also deletes the notes in the app's folder** (notes you have synced remain in Dropbox or on your server).
 
 ## Display and Language
 
@@ -49,8 +49,8 @@ An internet connection is required only for the following. All other features (v
 ### Dropbox Sync (free)
 
 - A Dropbox account (the free plan is fine). No {{ site.app_name }} account or license is required.
-- Available on: Windows, macOS, Android tablets and Chromebooks (iPad support is planned)
-- On Android tablets and Chromebooks, you sign in to Dropbox in your browser, allow access, and then paste the access code shown into the app.
+- Available on: Windows, macOS, iPad, Android tablets and Chromebooks
+- On iPad, Android tablets, Chromebooks and Mac (version 1.2.0 or later), you sign in to Dropbox in your browser, allow access, and then paste the access code shown into the app.
 
 ### SFTP Sync (licensed version)
 

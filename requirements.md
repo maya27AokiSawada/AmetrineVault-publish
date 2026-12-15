@@ -9,7 +9,7 @@ permalink: /requirements/
 
 # 使用要件
 
-<p class="meta">最終更新: {{ site.effective_date_ja }}</p>
+<p class="meta">最終更新: {{ site.requirements_updated_ja }}</p>
 
 ## 対応 OS
 
@@ -23,7 +23,7 @@ permalink: /requirements/
 
 - iPad・Android タブレットは**横向き**での利用を想定しています。3 つのペイン（ツリー・エディタ・アウトライン）を並べるため、スマートフォンの画面では十分に表示できない場合があります。
 - Chromebook では、キーボードとマウス（タッチパッド）での操作に対応しています。タッチスクリーンは必須ではありません。
-- **Android タブレット・Chromebook では、ノートをアプリ専用のフォルダに保存します。** 端末のほかのフォルダ（「ドキュメント」など）にあるファイルは開けません。ほかの端末とノートをやり取りするには、Dropbox か SFTP の同期を使ってください。**アプリを削除すると、アプリ専用のフォルダのノートも削除されます**（同期したノートは Dropbox・サーバーに残ります）。
+- **iPad・Android タブレット・Chromebook では、ノートをアプリ専用のフォルダに保存します。** 端末のほかのフォルダ（「ドキュメント」など）にあるファイルは開けません（iPad では、「ファイル」アプリでアプリのフォルダにノートを入れられます）。ほかの端末とノートをやり取りするには、Dropbox か SFTP の同期を使ってください。**アプリを削除すると、アプリ専用のフォルダのノートも削除されます**（同期したノートは Dropbox・サーバーに残ります）。
 
 ## 画面・言語
 
@@ -49,8 +49,8 @@ permalink: /requirements/
 ### Dropbox 連携（無料）
 
 - Dropbox のアカウント（無料プランでも可）。{{ site.app_name }} のアカウントやライセンスは要りません。
-- 対応: Windows・macOS・Android タブレット・Chromebook（iPad は今後対応予定）
-- Android タブレット・Chromebook では、ブラウザで Dropbox にログインして許可した後、表示されるアクセスコードをアプリに貼り付けて接続します。
+- 対応: Windows・macOS・iPad・Android タブレット・Chromebook
+- iPad・Android タブレット・Chromebook・Mac（1.2.0 以降）では、ブラウザで Dropbox にログインして許可した後、表示されるアクセスコードをアプリに貼り付けて接続します。
 
 ### SFTP 連携（ライセンス版）
 
