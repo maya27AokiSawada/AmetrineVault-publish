@@ -56,6 +56,13 @@ An internet connection is required only for the following. All other features (v
 
 SFTP sync becomes available after you purchase a license (one-time purchase). An {{ site.app_name }} account (email address and password) is required to purchase and verify the license.
 
+**Using a license across Stores**
+
+- Your license is tied to your {{ site.app_name }} account. Whichever of the App Store, Google Play or Microsoft Store you bought it from, you can use it on the other platforms by signing in with the same account.
+- "Restore purchase" only checks the Store of the device you are using. A purchase made in another Store **can only be restored on a device of that Store's platform** (for example, a purchase made on Google Play cannot be restored on a Mac).
+- If you can sign in to the account you purchased with, you do not need to restore. If you switched or deleted your account, restore on a device of the Store you purchased from, using the same Store account you purchased with.
+- Purchases from different Stores are handled separately. Refunds follow the rules of the Store where you purchased.
+
 - A server you can connect to over SSH (SFTP), and an account on it
 - Sign-in methods: password, or private key (OpenSSH or PEM format; passphrase-protected keys are supported)
 - When you connect to a server for the first time, the app shows the server's host key fingerprint. Compare it with the fingerprint provided by your server administrator.
