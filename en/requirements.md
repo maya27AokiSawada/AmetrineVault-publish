@@ -56,6 +56,11 @@ An internet connection is required only for the following. All other features (v
 
 SFTP sync becomes available after you purchase a license (one-time purchase). An {{ site.app_name }} account (email address and password) is required to purchase and verify the license.
 
+**Pricing**
+
+- The license is a one-time purchase, and paid features added after you buy are included (except subscription-only ones).
+- We plan to raise the price each time we add a major feature, so the earlier you buy, the better the value.
+
 **Using a license across Stores**
 
 - Your license is tied to your {{ site.app_name }} account. Whichever of the App Store, Google Play or Microsoft Store you bought it from, you can use it on the other platforms by signing in with the same account.

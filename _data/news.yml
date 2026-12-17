@@ -8,6 +8,18 @@
 #            （App Store・Google Play の審査ガイドラインで、他の購入方法への誘導が禁止されているため）。
 #            サイトのページには常に全件を載せる。
 
+- id: 2026-12-18-pricing
+  date: 2026-12-18
+  title:
+    ja: 今後の価格について
+    en: About future pricing
+  body:
+    ja: 有料機能は買い切りで、購入後に追加される機能もそのまま使えます（サブスクリプション専用の機能を除く）。大きな機能を追加するたびに価格を引き上げる予定のため、早くご購入いただくほどお得です。
+    en: >-
+      Paid features are a one-time purchase, and features added after you buy are included
+      (except subscription-only ones). We plan to raise the price each time we add a major feature,
+      so the earlier you buy, the better the value.
+
 - id: 2026-11-17-early-adopter
   date: 2026-11-17
   platforms: [windows]
